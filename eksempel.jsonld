@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "hjemmelaget pizza",
+  "recipeYield": "4 porsjoner",
+  "totalTime": "PT1H20M",
+  "recipeIngredient": [
+    "500 g hvetemel",
+    "3 dl lunkent vann",
+    "1 pakke tørrgjær",
+    "1 ss olivenolje",
+    "1/2 ts salt",
+    "1,5 dl tomatsaus",
+    "200 g revet ost",
+    "1/2 ts oregano",
+    "2 fedd hvitløk, finhakket",
+    "1 neve basilikum"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rør gjær ut i vannet og bland inn mel, olje og salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Elt deigen i 5–10 min og la den heve i 1 t."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Kjevle ut, smør på tomatsaus og strø over ost, oregano og hvitløk."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stek på 225 °C i 12–15 min til osten er gyllen."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Topp med basilikum og server med en gang."
+    }
+  ]
+}
