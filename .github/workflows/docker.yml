@@ -38,6 +38,27 @@ jobs:
             type=raw,value=latest,enable={{is_default_branch}}
             type=semver,pattern={{version}}
             type=semver,pattern={{major}}.{{minor}}
+      # Røyktest før publisering: et image som ikke starter herdet
+      # skal aldri nå GHCR.
+      - name: Bygg testimage (amd64)
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64
+          load: true
+          tags: norsk-mealie-konverter:smoke
+      - name: Røyktest herdet container
+        run: |
+          docker run -d --name smoke --read-only --cap-drop ALL \
+            --security-opt no-new-privileges:true -u 65534:65534 \
+            -p 127.0.0.1:8090:8090 norsk-mealie-konverter:smoke
+          for i in $(seq 1 30); do
+            if curl -sf http://127.0.0.1:8090/helse; then break; fi
+            sleep 2
+          done
+          curl -sf http://127.0.0.1:8090/helse | grep -q '"ok": true'
+          docker logs smoke
+          docker rm -f smoke
       - name: Bygg og publiser (amd64 + arm64)
         uses: docker/build-push-action@v6
         with:
