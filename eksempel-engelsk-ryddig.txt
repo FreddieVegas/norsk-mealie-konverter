@@ -1,0 +1,54 @@
+Best chocolate chip cookies ever
+================================
+
+You guys HAVE to try these, my grandma's secret recipe
+
+Porsjoner: 24 | Tid: 25 min | Forberedelse: 15 min | Steke-/koketid: 10 min | Temperatur: 175 °C
+
+Ingredienser:
+- 4,75 dl hvetemel
+- 1 ts natron
+- 1/2 ts salt
+- 225 g smør, romtemperert
+- 1,8 dl godt pakket brunt sukker
+- 1,2 dl sukker
+- 1 stort egg
+- 2 ts vaniljeekstrakt
+- 1,2 dl melk
+- 3,5 dl sjokoladebiter
+- en klype kanel
+- flaksalt, etter smak
+
+Fremgangsmåte:
+1. Forvarm ovnen til 175 °C og kle en stekeplate med bakepapir.
+2. Visp hvetemel, natron og salt i en stor bolle.
+3. Pisk smør med brunt sukker og sukker til det er kremete, ca. 2 min.
+4. Tilsett egg, vaniljeekstrakt og melk og bland godt.
+5. Vend inn sjokoladebiter og kanel.
+6. Stek i 10–12 min til det er gyllent. For ekstra sprø kanter bruk 220 °C i en 23 x 33 cm stekeform.
+7. La avkjøle i 5 min, strø over flaksalt og nyt!
+
+Flagg (sjekk disse — ingenting er gjettet stille):
+- Fjernet emojis fra teksten (støy fra videobeskrivelse).
+- Fjernet promo-/pratlinje fra videobeskrivelse: «Follow me for more recipes @sweetbakesdaily»
+- Fjernet lenke(r) fra teksten (støy fra videobeskrivelse).
+- Fjernet hashtag(s) fra teksten (støy fra videobeskrivelse).
+- Fjernet promo-/pratlinje fra videobeskrivelse: «Full recipe at»
+- Engelsk oppskrift: enheter konvertert til norske og vanlige ord oversatt med enkel ordliste — kontroller fremgangsmåten, ukjente engelske ord er beholdt.
+- «2 cups all-purpose flour»: cup er volum, så tørrvaren er blitt dl, ikke gram (tetthet varierer) — vei gjerne selv.
+- «3/4 cup packed brown sugar»: cup er volum, så tørrvaren er blitt dl, ikke gram (tetthet varierer) — vei gjerne selv.
+- «1/2 cup granulated sugar»: cup er volum, så tørrvaren er blitt dl, ikke gram (tetthet varierer) — vei gjerne selv.
+- Eggstørrelse i «1 large egg» er beholdt som «stort egg» — sjekk om størrelsen betyr noe for oppskriften.
+- «1 1/2 cups chocolate chips»: cup er volum, så tørrvaren er blitt dl, ikke gram (tetthet varierer) — vei gjerne selv.
+- Upresis mengde «a pinch of» i «a pinch of cinnamon» — oversatt til «en klype», vurder å angi vekt.
+- Upresis mengde «to taste» i «flaky sea salt to taste» — oversatt til «etter smak», ikke gjettet mengde.
+- Fjernet promo-/pratlinje fra videobeskrivelse: «Thanks for watching! Subscribe for more»
+- Tekst før/etter selve oppskriften er beholdt som beskrivelse — sjekk om noe er prat som kan slettes.
+
+Validering av schema.org/Recipe JSON-LD:
+- Ingen feil i påkrevde felt.
+- Mangler anbefalt: image
+- Mangler anbefalt: author
+- Mangler anbefalt: recipeCategory
+- Mangler anbefalt: keywords
+- Mangler anbefalt: nutrition
