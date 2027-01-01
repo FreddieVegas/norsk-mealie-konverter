@@ -1,0 +1,38 @@
+hjemmelaget pizza
+=================
+
+Porsjoner: 4 | Tid: ca 1 t 20 min | Temperatur: 225 °C
+
+Ingredienser:
+- 500 g hvetemel
+- 3 dl lunkent vann
+- 1 pakke tørrgjær
+- 1 ss olivenolje
+- 1/2 ts salt
+- 1,5 dl tomatsaus
+- 200 g revet ost
+- 1/2 ts oregano
+- 2 fedd hvitløk, finhakket
+- 1 neve basilikum
+
+Fremgangsmåte:
+1. Rør gjær ut i vannet og bland inn mel, olje og salt.
+2. Elt deigen i 5–10 min og la den heve i 1 t.
+3. Kjevle ut, smør på tomatsaus og strø over ost, oregano og hvitløk.
+4. Stek på 225 °C i 12–15 min til osten er gyllen.
+5. Topp med basilikum og server med en gang.
+
+Flagg (sjekk disse — ingenting er gjettet stille):
+- Upresis enhet «pakke» i «1 pakke tørrgjær» — beholdes som den er, vurder å angi vekt/volum.
+- Upresis enhet «neve» i «1 neve basilikum» — beholdes som den er, vurder å angi vekt/volum.
+
+Validering av schema.org/Recipe JSON-LD:
+- Ingen feil i påkrevde felt.
+- Mangler anbefalt: description
+- Mangler anbefalt: prepTime
+- Mangler anbefalt: cookTime
+- Mangler anbefalt: image
+- Mangler anbefalt: author
+- Mangler anbefalt: recipeCategory
+- Mangler anbefalt: keywords
+- Mangler anbefalt: nutrition
