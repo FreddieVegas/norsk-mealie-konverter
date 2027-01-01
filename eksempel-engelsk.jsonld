@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Best chocolate chip cookies ever",
+  "description": "You guys HAVE to try these, my grandma's secret recipe",
+  "recipeYield": "24 porsjoner",
+  "totalTime": "PT25M",
+  "prepTime": "PT15M",
+  "cookTime": "PT10M",
+  "recipeIngredient": [
+    "4,75 dl hvetemel",
+    "1 ts natron",
+    "1/2 ts salt",
+    "225 g smør, romtemperert",
+    "1,8 dl godt pakket brunt sukker",
+    "1,2 dl sukker",
+    "1 stort egg",
+    "2 ts vaniljeekstrakt",
+    "1,2 dl melk",
+    "3,5 dl sjokoladebiter",
+    "en klype kanel",
+    "flaksalt, etter smak"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Forvarm ovnen til 175 °C og kle en stekeplate med bakepapir."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Visp hvetemel, natron og salt i en stor bolle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pisk smør med brunt sukker og sukker til det er kremete, ca. 2 min."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Tilsett egg, vaniljeekstrakt og melk og bland godt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Vend inn sjokoladebiter og kanel."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stek i 10–12 min til det er gyllent. For ekstra sprø kanter bruk 220 °C i en 23 x 33 cm stekeform."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "La avkjøle i 5 min, strø over flaksalt og nyt!"
+    }
+  ]
+}
