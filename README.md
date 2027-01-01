@@ -19,6 +19,8 @@
 - Verktøyet har **ingen innebygd innlogging** og er bare ment for
   LAN/Tailscale. Ikke eksponer det rett mot internett.
 - Testet mot Mealie versjon `v3.33.0`.
+- Koden er utviklet med KI-hjelp; oversettelsen i selve verktøyet er
+  det ikke.
 
 Lite lokalt verktøy som rydder rotete oppskriftstekst. **Hovedbruken er å
 komme over en video på sosiale medier eller en engelsk oppskrift og
@@ -59,7 +61,7 @@ python3 oppskrift.py eksempel-rotete.txt --format json
 # Fra stdin
 cat rotete.txt | python3 oppskrift.py -
 
-# Enkel webside med lim-inn-felt og forhåndsvisning
+# Enkel webside for rask lokal test (hovedsiden er web/, se Docker)
 python3 oppskrift.py --serve 8765   # åpne http://localhost:8765
 ```
 
@@ -189,7 +191,7 @@ headeren `Authorization: Bearer <MEALIE_API_KEY>` (nøkkelen vises aldri).
 **Ekte opplasting** krever nøkkel og uttrykkelig bekreftelse:
 
 ```bash
-export MEALIE_API_KEY=<redacted>
+export MEALIE_API_KEY=<ditt-token>
 # valgfritt:
 # export MEALIE_BASE_URL='http://localhost:9925'
 # export MEALIE_GROUP='home'
@@ -226,9 +228,14 @@ docker compose up -d
 Siden svarer på `http://127.0.0.1:8090`. Sett `MEALIE_BASE_URL` i
 `compose.yaml` til adressen til din Mealie (i container peker
 `localhost` på containeren selv), og se kommentarene der for binding
-til LAN-/Tailscale-adresse. Et ferdigbygd image publiseres til GitHub
+til LAN-/Tailscale-adresse. Bruker du internt container-navn i samme
+Docker-nettverk (f.eks. på Unraid), sett også `MEALIE_PUBLIC_URL` til
+en adresse nettleseren din når, ellers virker ikke lenken til
+oppskriften etter import. Et ferdigbygd image publiseres til GitHub
 Container Registry ved push til `main` og ved versjonstagger
-(`ghcr.io/freddievegas/norsk-mealie-konverter:latest`).
+(`ghcr.io/freddievegas/norsk-mealie-konverter:latest`); lås gjerne
+til en fast versjon, f.eks. `:0.1.0`, i stedet for bevegelig
+`:latest`.
 
 ## Tester
 
@@ -250,7 +257,10 @@ POST-valideringer testes lokalt. Ingen ekte Mealie-server røres.
   skarp opplasting mot en ekte Mealie** (versjon:
   `v3.33.0`): `PUT` i steg 2, slug i POST-svaret,
   gruppe-stien `/g/{gruppe}/r/{slug}` og ingredienser som
-  `{"note": …}` virker. Strukturerte ingredienser (ev. parset via
+  `{"note": …}` virker. Merk at ingrediensene da havner som ren
+  tekst i Mealie («Som skrevet»), så porsjonsskalering og
+  sammenslåing i handlelista ikke skjer automatisk. Strukturerte
+  ingredienser (ev. parset via
   `/api/parser/ingredients`) er fortsatt ikke prøvd, og `PATCH` er kun
   mock-testet.
 - Den innebygde `--serve`-websiden binder kun til `127.0.0.1` og har ingen
@@ -260,7 +270,9 @@ POST-valideringer testes lokalt. Ingen ekte Mealie-server røres.
 ## Filer
 
 - `oppskrift.py` — hele verktøyet (CLI + innebygd webside + felles Mealie-logikk).
-- `web/app.py` — nettsiden (se `web/README.md`).
+- `web/app.py` — nettsiden (hovedsiden, den Docker kjører).
+- `web/README.md` — oppsett og drift av nettsiden.
+- `.github/workflows/` — tester og Docker-bygg til GHCR.
 - `Dockerfile` og `compose.yaml` — containerkjøring fra repo-rota.
 - `LICENSE` — AGPL-3.0-or-later.
 - `tests/test_oppskrift.py` — tester (stdlib unittest, lokal mock-Mealie).
