@@ -14,13 +14,14 @@
 **Viktig, rett ut:**
 
 - Oversettelsen bruker kun en enkel, deterministisk ordliste — **ikke
-  KI**. Ukjente ord beholdes, og usikre ting flagges i stedet for å
+  AI**. Ukjente ord beholdes, og usikre ting flagges i stedet for å
   gjettes. Les alltid gjennom flaggene.
 - Verktøyet har **ingen innebygd innlogging** og er bare ment for
   LAN/Tailscale. Ikke eksponer det rett mot internett.
 - Testet mot Mealie versjon `v3.33.0`.
-- Koden er utviklet med KI-hjelp; oversettelsen i selve verktøyet er
-  det ikke.
+- Koden er i hovedsak skrevet med AI etter mine spesifikasjoner og
+  testet mot en ekte Mealie-instans; selve oppskriftsoversettelsen
+  bruker ikke AI. Hobbyprosjekt som lappes etter behov.
 
 Lite lokalt verktøy som rydder rotete oppskriftstekst. **Hovedbruken er å
 komme over en video på sosiale medier eller en engelsk oppskrift og
