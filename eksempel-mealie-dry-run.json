@@ -1,0 +1,89 @@
+{
+  "dry_run": true,
+  "base_url": "http://localhost:9925",
+  "group": "home",
+  "public_url": null,
+  "update_method": "PUT",
+  "headers": {
+    "Authorization": "Bearer <MEALIE_API_KEY>",
+    "Content-Type": "application/json"
+  },
+  "steg_1": {
+    "method": "POST",
+    "url": "http://localhost:9925/api/recipes",
+    "body": {
+      "name": "hjemmelaget pizza"
+    }
+  },
+  "steg_2": {
+    "method": "PUT",
+    "url": "http://localhost:9925/api/recipes/<slug-fra-mealie>",
+    "body": {
+      "name": "hjemmelaget pizza",
+      "description": "",
+      "recipeYield": "4 porsjoner",
+      "totalTime": "ca 1 t 20 min",
+      "prepTime": "",
+      "cookTime": "",
+      "recipeIngredient": [
+        {
+          "note": "500 g hvetemel"
+        },
+        {
+          "note": "3 dl lunkent vann"
+        },
+        {
+          "note": "1 pakke tørrgjær"
+        },
+        {
+          "note": "1 ss olivenolje"
+        },
+        {
+          "note": "1/2 ts salt"
+        },
+        {
+          "note": "1,5 dl tomatsaus"
+        },
+        {
+          "note": "200 g revet ost"
+        },
+        {
+          "note": "1/2 ts oregano"
+        },
+        {
+          "note": "2 fedd hvitløk, finhakket"
+        },
+        {
+          "note": "1 neve basilikum"
+        }
+      ],
+      "recipeInstructions": [
+        {
+          "title": "",
+          "text": "Rør gjær ut i vannet og bland inn mel, olje og salt."
+        },
+        {
+          "title": "",
+          "text": "Elt deigen i 5–10 min og la den heve i 1 t."
+        },
+        {
+          "title": "",
+          "text": "Kjevle ut, smør på tomatsaus og strø over ost, oregano og hvitløk."
+        },
+        {
+          "title": "",
+          "text": "Stek på 225 °C i 12–15 min til osten er gyllen."
+        },
+        {
+          "title": "",
+          "text": "Topp med basilikum og server med en gang."
+        }
+      ],
+      "extras": {
+        "temperatur": "225 °C"
+      },
+      "slug": "<slug-fra-mealie>"
+    }
+  },
+  "visning_url": "http://localhost:9925/g/home/r/<slug-fra-mealie>"
+}
