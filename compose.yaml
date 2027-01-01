@@ -1,0 +1,51 @@
+# Norsk Mealie-konverter — Rydd, oversett og konverter oppskrifter til Mealie.
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Start:  docker compose up -d
+# Siden svarer da på http://127.0.0.1:8090
+#
+# VIKTIG: Siden har ingen innlogging. Den er ment for LAN/Tailscale og
+# skal IKKE eksponeres direkte mot internett. Standardbindingen under
+# er derfor kun localhost. Vil du nå den fra andre enheter på
+# hjemmenettet, endre bindingen til maskinens LAN-IP, f.eks.
+# "192.168.1.10:8090:8090", eller Tailscale-IP-en din, f.eks.
+# "100.64.0.1:8090:8090" (merk: binding til Tailscale-IP kan feile ved
+# reboot hvis Docker starter før Tailscale er oppe).
+services:
+  norsk-mealie-konverter:
+    build: .
+    # Ferdigbygd image fra GitHub Container Registry (etter publisering):
+    # image: ghcr.io/freddievegas/norsk-mealie-konverter:latest
+    container_name: norsk-mealie-konverter
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - "no-new-privileges:true"
+    user: "65534:65534"
+    environment:
+      PORT: "8090"
+      PYTHONDONTWRITEBYTECODE: "1"
+      # Adressen til din Mealie. Standard i koden er
+      # http://localhost:9925, som inne i en container peker på
+      # containeren selv — sett derfor denne til Mealie-maskinens
+      # adresse på nettverket ditt, f.eks.:
+      # MEALIE_BASE_URL: "http://192.168.1.10:9925"
+      # Valgfritt:
+      # MEALIE_PUBLIC_URL: "http://100.64.0.1:9925"  # visningslenke, f.eks. over Tailscale
+      # MEALIE_GROUP: "home"                          # gruppe i /g/{gruppe}/r/{slug}
+      # MEALIE_UPDATE_METHOD: "PUT"                   # PUT eller PATCH
+    ports:
+      - "127.0.0.1:8090:8090"
+    healthcheck:
+      # python:*-alpine har verken curl eller wget; bruk python3/urllib.
+      test:
+        - CMD
+        - python3
+        - -c
+        - "import os,urllib.request; urllib.request.urlopen('http://127.0.0.1:'+os.environ.get('PORT','8090')+'/helse', timeout=3)"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
