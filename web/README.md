@@ -19,7 +19,7 @@ til Mealie med API-token.
   hverandre.
 - Språk kan velges (automatisk/norsk/engelsk); engelsk ordliste
   kjøres bare på engelsk tekst. Oversettelsen er en enkel,
-  deterministisk ordliste, ikke KI — usikre ting flagges i stedet for
+  deterministisk ordliste, ikke AI — usikre ting flagges i stedet for
   å gjettes.
 - Alle felter er redigerbare før import, inkludert forberedelse og
   steke-/koketid. «Kopier JSON-LD» bygges fra de redigerte feltene.
